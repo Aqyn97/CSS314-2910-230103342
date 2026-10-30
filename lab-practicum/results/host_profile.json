@@ -1,0 +1,19 @@
+{
+  "student_id": "230103342",
+  "cpu_model": "Apple M2",
+  "architecture": "arm64",
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "performance_cores": 4,
+  "efficiency_cores": 4,
+  "cache_line_bytes_reported": 128,
+  "performance_l1_data_bytes": 131072,
+  "efficiency_l1_data_bytes": 65536,
+  "performance_l2_bytes": 16777216,
+  "efficiency_l2_bytes": 4194304,
+  "l3_bytes": null,
+  "cpu_base_frequency_hz": null,
+  "kernel": "25.6.0",
+  "python_version": "3.11.4",
+  "python_implementation": "CPython"
+}
